@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: white;
+        }
+
+        .container {
+            width: 400px;
+            margin: 40px auto;
+            padding: 1px;
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            color: rgb(4, 4, 5);
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 95%;
+            padding: 10px;
+            margin: 8px 0 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: skyblue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Student Registration Form</h2>
+
+    <form>
+
+        <label>First Name:</label>
+        <input type="text" placeholder="Enter first name" required>
+
+        <label>Last Name:</label>
+        <input type="text" placeholder="Enter last name" required>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter email" required>
+
+        <label>Mobile Number:</label>
+        <input type="tel" placeholder="Enter mobile number"
+               pattern="[0-9]{10}" required>
+
+        <label>Date of Birth:</label>
+        <input type="date" required>
+
+        <label>Branch:</label>
+        <select required>
+            <option value="">Select Branch</option>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>EEE</option>
+            <option>Mechanical</option>
+            <option>Civil</option>
+        </select>
+
+        <label>City:</label>
+        <select required>
+            <option value="">Select City</option>
+            <option>Tirupati</option>
+            <option>Bhimavaram</option>
+            <option>Vijayawada</option>
+            <option>Visakhapatnam</option>
+            <option>Guntur</option>
+            <option>Nellore</option>
+            <option>Kurnool</option>
+            <option>Rajahmundry</option>
+            <option>Kadapa</option>
+            <option>Anantapur</option>
+            <option>Chittoor</option>
+        </select>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+</div>
+
+</body>
+</html> 

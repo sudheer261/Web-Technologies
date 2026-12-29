@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Application Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: white;
+        }
+
+        .container {
+            width: 420px;
+            margin: 30px auto;
+            padding: 1px;
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            color: rgb(4, 4, 4);
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 95%;
+            padding: 10px;
+            margin: 8px 0 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .option input {
+            width: auto;
+        }
+
+        button {
+            width: 48%;
+            padding: 12px;
+            background-color: darkblue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .reset {
+            background-color: darkblue;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Job Application Form</h2>
+
+    <form>
+
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your full name" required>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Mobile Number:</label>
+        <input type="tel" placeholder="Enter mobile number"
+               pattern="[0-9]{10}" required>
+
+        <label>Date of Birth:</label>
+        <input type="date" required>
+
+        <label>Gender:</label>
+        <div class="option">
+            <input type="radio" name="gender" required> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+        </div>
+
+        <br>
+
+        <label>Job Role:</label>
+        <select required>
+            <option value="">Select Job Role</option>
+            <option>Software Developer</option>
+            <option>Web Developer</option>
+            <option>Java Developer</option>
+            <option>Python Developer</option>
+            <option>Data Analyst</option>
+            <option>Cyber Security Analyst</option>
+            <option>UI/UX Designer</option>
+        </select>
+
+        <label>Skills:</label>
+        <input type="text" placeholder="Enter your skills">
+
+        <label>Upload CV:</label>
+        <input type="file" accept=".pdf,.doc,.docx" required>
+
+        <label>About Yourself:</label>
+        <textarea rows="5" placeholder="Write about yourself"></textarea>
+
+        <br>
+
+        <button type="submit">Submit</button>
+        <button type="reset" class="reset">Reset</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

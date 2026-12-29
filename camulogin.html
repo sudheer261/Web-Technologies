@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MBU Login</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial;
+        }
+
+        body {
+            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiDFgtqXPhHYj4_6mcYKcU5_R7pjE5Me9zUExjOtED5OHKOfx9BHub8Y0&s=10');
+            background-size: cover;
+            scroll-behavior: smooth;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login {
+            background: white;
+            width: 400px;
+            padding: 25px 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 2px 5px white;
+        }
+
+        .camu {
+            background: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 100px;
+        }
+
+        .logo {
+            width: 100px;
+            height: 65px;
+            
+        }
+
+        h2 {
+            font-size: 20px;
+            margin: 10px;
+        }
+
+        a {
+            color: #269bd3;
+            font-size: 14px;
+        }
+
+        form {
+            text-align: left;
+            margin-top: 30px;
+        }
+
+        label {
+            display: block;
+            margin: 15px 0 8px;
+            font-size: 17px;
+        }
+
+        input {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 25px;
+            background: #299bd3;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .or {
+            margin: 25px;
+        }
+
+        .google {
+            background: white;
+            color: #333;
+            border: 1px solid #ddd;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login">
+
+        <div class="camu">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIgNuxi6MLDrH0eQacL_3QXvKl9Ae7WQD7BFeIrXfnDw&s=10" class="logo">
+        </div>
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-vS2pqTAYfMAKPWIrHjRai5bn9fd0Q6M4lLjFKOjnrg&s=10" class="logo">
+
+        <h2>Mohan Babu University</h2>
+
+        <a href="">Not from Mohan Babu University?</a>
+
+        <form>
+            <label>Username</label>
+            <input type="text">
+
+            <label>Password</label>
+            <input type="password">
+
+            <a href="#">Forgot Password?</a>
+
+            <button type="submit">Login</button>
+        </form>
+
+        <p class="or">──────── OR ────────</p>
+
+        <button class="google">🌐 Continue with Google</button>
+
+    </div>
+
+</body>
+</html>
